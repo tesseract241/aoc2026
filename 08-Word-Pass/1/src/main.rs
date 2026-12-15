@@ -1,7 +1,7 @@
 use std::fs::File;
 use std::io::Read;
 fn main() {
-    let mut file = File::open("../test").unwrap();
+    let mut file = File::open("../input").unwrap();
     let mut r = String::new();
     file.read_to_string(&mut r).unwrap();
     let mut seed = r.lines().next().unwrap().split_whitespace().skip(1).next().unwrap().to_string();
